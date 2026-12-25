@@ -1,0 +1,41 @@
+{
+  "item": {
+    "id": "cc.feb.xingyu",
+    "restype": "quick_app",
+    "name": "邻座艾莉养成计划",
+    "description": "Galgame风校园恋爱养成游戏。与银发蓝瞳的傲娇优等生艾莉成为邻座，在四季校园日常里连续追剧情、读懂她的俄语真心话、互动养成并解锁多结局与纪念CG，全员鲜活、画面精致、演出轻量不卡顿。",
+    "preview": [
+      "media/屏幕截图 2026-12-25 194442  333.png",
+      "media/屏幕截图 2026-12-25 194530  333.png",
+      "media/屏幕截图 2026-12-25 194355   333.png"
+    ],
+    "icon": "media/星语青春纪-图标.webp",
+    "cover": "media/星语青春纪-宣传图.png",
+    "author": [
+      {
+        "name": "qw1314",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "获取激活码",
+      "url": "https://feb.kealnb.cc",
+      "icon": "globe"
+    }
+  ],
+  "downloads": {
+    "xmb9p": {
+      "version": "1.0.2",
+      "file_name": "downloads/邻座艾莉养成计划：星语青春纪-方屏款.rpk",
+      "versionCode": 3
+    },
+    "xmb10p": {
+      "version": "1.0.2",
+      "file_name": "downloads/邻座艾莉养成计划：星语青春纪-方屏款.rpk",
+      "versionCode": 3
+    }
+  },
+  "ext": {}
+}
