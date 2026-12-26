@@ -2,7 +2,7 @@
   "item": {
     "id": "cc.feb.xingyu",
     "restype": "quick_app",
-    "name": "邻座艾莉养成计划",
+    "name": "邻座艾莉养成计划：星语青春纪",
     "description": "Galgame风校园恋爱养成游戏。与银发蓝瞳的傲娇优等生艾莉成为邻座，在四季校园日常里连续追剧情、读懂她的俄语真心话、互动养成并解锁多结局与纪念CG，全员鲜活、画面精致、演出轻量不卡顿。",
     "preview": [
       "media/屏幕截图 2026-12-25 194442  333.png",
@@ -10,7 +10,7 @@
       "media/屏幕截图 2026-12-25 194355   333.png"
     ],
     "icon": "media/星语青春纪-图标.webp",
-    "cover": "media/艾莉养成记-三幕夏日头图.png",
+    "cover": "media/艾莉养成记-清晰版头图.png",
     "author": [
       {
         "name": "qw1314",
